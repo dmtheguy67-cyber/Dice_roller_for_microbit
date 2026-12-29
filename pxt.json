@@ -4,7 +4,8 @@
     "dependencies": {
         "core": "*",
         "radio": "*",
-        "microphone": "*"
+        "microphone": "*",
+        "dice": "github:dmtheguy67-cyber/Dice_roller_for_microbit#44e88fb9d0d07cd15af7a96d59bb245ffd1f2acb"
     },
     "files": [
         "main.blocks",
